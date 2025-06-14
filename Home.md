@@ -17,15 +17,16 @@ React의 철학에 맞춰 내가 직접 설계한 기능 구조와 컴포넌트 
 ## 📚 공부 (Study Notes)
 
 JSX, 상태 관리, 이벤트 위임 등 핵심 개념을 학습하며 정리한 내용을 기록합니다.  
-- [JSX 파싱과 Babel 설정(esbuild 차이점)](./공부/jsx-and-babel)
-- [함수형 컴포넌트 렌더링 흐름](./공부/function-components)
-- [리액트의 이벤트 등록 방식](./공부/event-delegation)
+- [JSX는 어떻게 파싱되는 것이며 Babel의 역할은 무엇인가? (Esbuild와의 차이점)](https://github.com/wan0514/fe-my-react/wiki/[학습]-jsx는-어떻게-파싱되는-것이며-Babel의-역할은-무엇인가%3F-(Esbuild와의-차이점))
+- [JSX 파싱 및 핸들러 전달 실험](https://github.com/wan0514/fe-my-react/wiki/[학습]-JSX-파싱-및-핸들러-전달-실험)
+- [함수형 컴포넌트 렌더링 흐름](https://github.com/wan0514/fe-my-react/wiki/[학습]-함수형-컴포넌트-렌더링-흐름)
+- [이벤트 위임 방식 학습](https://github.com/wan0514/fe-my-react/wiki/[학습]-이벤트-위임(Event-Delegation)-방식)
 
 ---
 
 ## 🛠️ 문제 해결 (Troubleshooting)
 
 개발 도중 발생한 문제와 그에 대한 원인 분석, 해결 과정 등을 기록합니다.  
-- [nested function component 에러 해결](./문제해결/nested-function-error)
-- [JSX에서 createElement 자동 인식 문제](./문제해결/jsx-autoinject)
+- [nested function component 에러 해결](https://github.com/wan0514/fe-my-react/wiki/%5B%EB%AC%B8%EC%A0%9C%ED%95%B4%EA%B2%B0%5D-%EC%A4%91%EC%B2%A9%EB%90%9C-%ED%95%A8%EC%88%98%ED%98%95-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8(nested-function-component)-%EC%97%90%EB%9F%AC-%ED%95%B4%EA%B2%B0)
+- [JSX에서 createElement 자동 인식 문제](https://github.com/wan0514/fe-my-react/wiki/%5B%EB%AC%B8%EC%A0%9C%ED%95%B4%EA%B2%B0%5D-JSX%EC%97%90%EC%84%9C-createElement-%EC%9E%90%EB%8F%99-%EC%9D%B8%EC%8B%9D-%EB%AC%B8%EC%A0%9C)
 - [텍스트 노드 처리 방식 리팩토링](./문제해결/text-node-refactor)
