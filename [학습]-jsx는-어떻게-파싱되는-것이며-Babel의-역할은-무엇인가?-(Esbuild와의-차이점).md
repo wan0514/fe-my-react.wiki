@@ -104,20 +104,10 @@ export default defineConfig({
 ### 7. 자동 import plugin 개발
 
 - 수동 import의 번거로움을 해결하기 위해 자동 import를 구현할 필요가 있었음
-- `@rollup/plugin-inject`를 사용하면 특정 식별자(`createElement`) 사용 시 자동으로 import 문을 삽입할 수 있음
-- 그러나 절대 경로, alias 설정 등에서 제약이 있었음
-- 따라서 해당 문제를 해결하기 위해 직접 `자동 import plugin`을 개발함
+- `@rollup/plugin-inject`를 사용하면 특정 식별자(`createElement`) 사용 시 자동으로 import 문을 삽입 가능
 
-#### 나의 자동 import plugin 처리 흐름
-
-- esbuild가 JSX를 `createElement(...)`로 변환함
-- 해당 식별자를 사용하는 모든 JS/JSX 파일에 자동으로 import 문을 삽입
-- Vite 플러그인 형태로 동작하며, 경로 문제를 해결하기 위해 `path.resolve`와 alias 처리도 함께 구성함
-
----
 
 ### 8. 결론
 
 - JSX는 Babel 또는 esbuild에 의해 `createElement` 호출 코드로 변환됨
 - classic 방식에서는 JSX를 사용할 때마다 `createElement`를 직접 import해야 함
-- 이를 자동화하기 위해 플러그인을 개발하여 모든 JSX 파일에서 `createElement`를 전역처럼 사용할 수 있도록 처리함
