@@ -29,4 +29,4 @@ JSX, 상태 관리, 이벤트 위임 등 핵심 개념을 학습하며 정리한
 개발 도중 발생한 문제와 그에 대한 원인 분석, 해결 과정 등을 기록합니다.  
 - [nested function component 에러 해결](https://github.com/wan0514/fe-my-react/wiki/%5B%EB%AC%B8%EC%A0%9C%ED%95%B4%EA%B2%B0%5D-%EC%A4%91%EC%B2%A9%EB%90%9C-%ED%95%A8%EC%88%98%ED%98%95-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8(nested-function-component)-%EC%97%90%EB%9F%AC-%ED%95%B4%EA%B2%B0)
 - [JSX에서 createElement 자동 인식 문제](https://github.com/wan0514/fe-my-react/wiki/%5B%EB%AC%B8%EC%A0%9C%ED%95%B4%EA%B2%B0%5D-JSX%EC%97%90%EC%84%9C-createElement-%EC%9E%90%EB%8F%99-%EC%9D%B8%EC%8B%9D-%EB%AC%B8%EC%A0%9C)
-- [텍스트 노드 처리 방식 리팩토링](./문제해결/text-node-refactor)
+- [텍스트 노드 처리 방식 리팩토링](https://github.com/wan0514/fe-my-react/wiki/%5B%EB%AC%B8%EC%A0%9C%ED%95%B4%EA%B2%B0%5D-%ED%85%8D%EC%8A%A4%ED%8A%B8-%EB%85%B8%EB%93%9C-%EC%B2%98%EB%A6%AC-%EB%B0%A9%EC%8B%9D-%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81)
