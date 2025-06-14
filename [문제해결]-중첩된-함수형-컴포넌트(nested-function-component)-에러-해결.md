@@ -5,7 +5,8 @@
 - JSX에서 `<App />`처럼 함수형 컴포넌트를 사용했을 때는 정상적으로 렌더링됨
 - 그러나 `<Parent><Child /></Parent>` 같은 구조의 **중첩 함수형 컴포넌트**는 렌더링되지 않거나, `createElement(type)` 호출 시 에러 발생
 
-![image.png](attachment:03204d9e-c577-48c4-a51a-67058cd9c127:image.png)
+![image](https://github.com/user-attachments/assets/cd227ecd-b2bb-4cf7-8b06-26b93a51069a)
+
 
 ### 원인 분석
 
