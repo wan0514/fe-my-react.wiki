@@ -19,7 +19,7 @@ React의 철학에 맞춰 내가 직접 설계한 기능 구조와 컴포넌트 
 JSX, 상태 관리, 이벤트 위임 등 핵심 개념을 학습하며 정리한 내용을 기록합니다.  
 - [JSX 파싱과 Babel 설정](./공부/jsx-and-babel)
 - [함수형 컴포넌트 렌더링 흐름](./공부/function-components)
-- [React의 선언형 방식과 단방향 데이터 흐름](./공부/react-principles)
+- [리액트의 이벤트 등록 방식](./공부/event-delegation)
 
 ---
 
