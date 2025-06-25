@@ -108,6 +108,7 @@ React는 **가상 DOM(VNode Tree)**를 통해 상태를 보관합니다.
 ### ✅ 재설계
 
 - `createVNodeTree`라는 함수를 만들어 VNode 트리를 먼저 생성
+  - 현재는 VNode 트리를 생성하지 않고, vnode를 기반으로 Dom요소를 만들어서 root 노드에 appendChild 하는 방식으로 구현되어있음. 따라서 render, createDom 로직도 VNode 트리를 만드는 로직과 함께 더불어 수정이 필요.
 - 각 VNode에 `_hookContext`, `_instanceId` 등을 저장
 - `renderApp()` 단계에서 oldTree와 newTree를 비교
 - `diff(oldTree, newTree)` → `patch(patches)` 호출
