@@ -5,6 +5,13 @@
 
 ---
 
+## 🚀 프로젝트 회고
+
+프로젝트를 진행하며 겪은 시행착오와 주요 아키텍처 변경 사항에 대한 회고입니다.
+- **[[회고] ver1의 한계와 ver2 VNode 아키텍처로의 전환](https://github.com/wan0514/fe-my-react/wiki/%5B%EB%AC%B8%EC%A0%9C%EC%99%80-%ED%95%B4%EA%B2%B0%5D-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%83%81%ED%83%9C-%EB%A7%B5%ED%95%91-%EC%84%A4%EA%B3%84-%ED%9A%8C%EA%B3%A0-%EB%B0%8F-%EC%9E%AC%EC%84%A4%EA%B3%84-%EB%B0%A9%ED%96%A5)**
+
+---
+
 ## 🛠️ 문제 해결 (Troubleshooting)
 
 개발 도중 발생한 문제와 그에 대한 원인 분석, 해결 과정 등을 기록합니다.  
